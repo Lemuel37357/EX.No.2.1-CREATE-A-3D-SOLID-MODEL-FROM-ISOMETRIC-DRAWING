@@ -21,6 +21,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 6. Draw the Right Side View (SV) on the left or right side of the Front View according to the given projection method (First Angle or Third Angle Projection).
 7. Usually, First Angle Projection is followed unless otherwise specified in the question.
 
+![Procedure 1](images/proc_1.png)
+
 ### Step 2: Drawing the Front View (FV)
 1. First, draw the main body with an overall width of 100 mm and a height of 50 mm.
 2. Draw the rectangular outline of the main body using the given dimensions.
@@ -31,6 +33,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
    - Add the outlines of the smaller buttons and dials on the top surface.
 6. Finally, darken all the visible outlines using an HB pencil.
 
+![Procedure 2](images/proc_2.png)
+
 ### Step 3: Drawing the Top View (TV)
 1. First, draw vertical projection lines downwards from the major features of the Front View to maintain proper alignment.
 2. Mark the total depth of the object as 55 mm, which includes 35 mm for the main body and 20 mm for the lens projection.
@@ -38,6 +42,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4. Show the cylindrical lens projecting forward by drawing its corresponding projection boundaries up to 20 mm.
 5. Draw the square button block and circular dial (Ø20) on the top surface according to the given dimensions.
 6. Maintain the correct spacing of approximately 15 mm wherever specified in the drawing.
+
+![Procedure 3](images/proc_3.png)
 
 ### Step 4: Drawing the Side View (SV)
 1. Use a 45° miter line from the Top View or horizontal projection lines from the Front View to construct the Side View.
